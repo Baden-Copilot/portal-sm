@@ -1,0 +1,6 @@
+{
+  "name": "Korlantas Polda NTB",
+  "description": "Portal Resmi Korlantas Polda Nusa Tenggara Barat - Layanan Lalu Lintas Modern, Informasi ETLE, Pengaduan, dan Pemantauan Kondisi Jalan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

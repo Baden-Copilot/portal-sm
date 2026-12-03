@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    @apply bg-slate-950 text-slate-100 antialiased selection:bg-blue-600 selection:text-white;
+  }
+}
+
+/* Custom Tenun motif pattern background */
+.bg-tenun-pattern {
+  background-image: radial-gradient(rgba(217, 119, 6, 0.15) 1px, transparent 1px), radial-gradient(rgba(59, 130, 246, 0.1) 1px, transparent 1px);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
