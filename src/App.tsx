@@ -269,11 +269,11 @@ export default function App() {
 
       {/* HERO SECTION */}
       <section id="beranda" className="relative min-h-[92vh] flex items-center justify-center pt-28 pb-16 overflow-hidden">
-        {/* Full-width Background Image with Balanced Dark Scrim */}
+        {/* Full-width Background Image combining City, Mountain (Rinjani), and Sea */}
         <div className="absolute inset-0 z-0">
           <img 
             src="/src/assets/images/hero_ntb_clean_composite_1796279863530.jpg" 
-            alt="Landmark NTB: Kota, Gunung Rinjani, dan Pantai Laut" 
+            alt="Landmark NTB: Kota Mataram, Gunung Rinjani, dan Pantai Laut" 
             className="w-full h-full object-cover object-center scale-105"
             referrerPolicy="no-referrer"
           />
